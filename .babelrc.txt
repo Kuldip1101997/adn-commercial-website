@@ -1,0 +1,8 @@
+.babelrc
+{
+    "presets": [
+        "next/babel"
+    ]
+}
+
+Development
